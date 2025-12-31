@@ -1,0 +1,5 @@
+{
+  "name": "EduGenius AI Student Assistant",
+  "description": "An AI-powered academic companion that explains concepts, generates study quizzes, summarizes text, and improves writing quality using structured prompt engineering.",
+  "requestFramePermissions": []
+}
